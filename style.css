@@ -1,0 +1,10 @@
+#root audio,
+#root canvas,
+#root embed,
+#root iframe,
+#root img,
+#root object,
+#root svg,
+#root video {
+  vertical-align: revert-layer!important;
+}
